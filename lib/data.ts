@@ -29,3 +29,4 @@ export const roomPresets = [
   { label: "Small 8x10", width: 8, depth: 10 },
   { label: "Large 12x16", width: 12, depth: 16 },
 ];
+// adjust
